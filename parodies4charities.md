@@ -38,6 +38,9 @@ by purchasing this album, you are directly supporting the following charitable c
 2026/10/01 - 2026/10/31 &nbsp; &nbsp; &nbsp; sales qty = 7 &nbsp; &nbsp; | &nbsp; &nbsp; sales rev = $206.09 &nbsp; &nbsp; | &nbsp; &nbsp; taxes/fees = $44.10 &nbsp; &nbsp; | &nbsp; &nbsp; net revenue = <b>$161.99</b><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; total donated = <b>$168.00</b> (42 x 4) <a target="_blank" rel="noopener noreferrer" href="https://bsky.app/profile/quiteadept.itch.io/post/3mzbaw3pvfs27">view post</a>
 
+2026/11/01 - 2026/11/30 &nbsp; &nbsp; &nbsp; sales qty = 3 &nbsp; &nbsp; | &nbsp; &nbsp; sales rev = $51.20 &nbsp; &nbsp; | &nbsp; &nbsp; taxes/fees = $13.53 &nbsp; &nbsp; | &nbsp; &nbsp; net revenue = <b>$37.67</b><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; total donated = <b>$40.00</b> (10 x 4) <a target="_blank" rel="noopener noreferrer" href="https://bsky.app/profile/quiteadept.itch.io/post/3n3mw4bmlyc2w">view post</a>
+
 <br><br><br>
 # FAQ
 <br>
