@@ -24,6 +24,29 @@
 <br>
 <br>
 
+### Grieflow
+
+Time you borrow, full of sorrow<br>
+Can't return<br>
+Hours spent on grief you lent<br>
+A lesson learned<br>
+<br>
+Oh, the toll is growing<br>
+Soul overflowing<br>
+Teach it to me<br>
+Without knowing<br>
+<br>
+Fill me up with your despair<br>
+I've had decades to prepare<br>
+<br>
+<font color="#616569"><sup>added 2026/12/04</sup></font>
+<br>
+<br>
+<br>
+<center>- - - - - - - - – – – – – – – – — — — — — — — — – – – – – – – – - - - - - - - -</center>
+<br>
+<br>
+
 ### the light beneath the eyelid
 
 between the eye<br>
